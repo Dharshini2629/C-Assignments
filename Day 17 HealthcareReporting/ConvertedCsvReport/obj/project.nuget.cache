@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "0XNVVzG5dQQ=",
+  "success": true,
+  "projectFilePath": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\C# Assignments\\Day 17 HealthcareReporting\\ConvertedCsvReport\\healthcare-summary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.16\\microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.16\\microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.16\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\microsoft.netcore.app.runtime.nativeaot.win-x64\\10.0.16\\microsoft.netcore.app.runtime.nativeaot.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\Dharshini Senthil\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

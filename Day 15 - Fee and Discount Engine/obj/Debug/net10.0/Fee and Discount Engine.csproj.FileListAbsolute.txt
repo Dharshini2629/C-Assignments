@@ -1,0 +1,16 @@
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.exe
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.deps.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.runtimeconfig.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.runtimeconfig.dev.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\bin\Debug\net10.0\Fee and Discount Engine.pdb
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.GeneratedMSBuildEditorConfig.editorconfig
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.AssemblyInfoInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.AssemblyInfo.cs
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.csproj.CoreCompileInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\refint\Fee and Discount Engine.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.pdb
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and Discount Engine.genruntimeconfig.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\ref\Fee and Discount Engine.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Fee and Discount Engine\obj\Debug\net10.0\Fee and .3CD255F2.Up2Date

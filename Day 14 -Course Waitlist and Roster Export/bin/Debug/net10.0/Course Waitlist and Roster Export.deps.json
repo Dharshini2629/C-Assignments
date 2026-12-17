@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Course Waitlist and Roster Export/1.0.0": {
+        "runtime": {
+          "Course Waitlist and Roster Export.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Course Waitlist and Roster Export/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

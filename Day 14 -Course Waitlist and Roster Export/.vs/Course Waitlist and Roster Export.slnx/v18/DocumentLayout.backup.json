@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|f:\\phase -2\\c# digital foundation scope\\c#\\course waitlist and roster export\\rosterexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|solutionrelative:rosterexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|f:\\phase -2\\c# digital foundation scope\\c#\\course waitlist and roster export\\rostersorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|solutionrelative:rostersorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|f:\\phase -2\\c# digital foundation scope\\c#\\course waitlist and roster export\\registrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|solutionrelative:registrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|f:\\phase -2\\c# digital foundation scope\\c#\\course waitlist and roster export\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D92734E-F3D0-4BB1-81F9-2A9993A54C7A}|Course Waitlist and Roster Export.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RosterSorter.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RosterSorter.cs",
+              "RelativeDocumentMoniker": "RosterSorter.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RosterSorter.cs",
+              "RelativeToolTip": "RosterSorter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:25:43.939Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RosterExporter.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RosterExporter.cs",
+              "RelativeDocumentMoniker": "RosterExporter.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RosterExporter.cs",
+              "RelativeToolTip": "RosterExporter.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwDkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:29:38.485Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationManager.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RegistrationManager.cs",
+              "RelativeDocumentMoniker": "RegistrationManager.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\RegistrationManager.cs",
+              "RelativeToolTip": "RegistrationManager.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:23:00.343Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\C#\\Course Waitlist and Roster Export\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:27:13.573Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

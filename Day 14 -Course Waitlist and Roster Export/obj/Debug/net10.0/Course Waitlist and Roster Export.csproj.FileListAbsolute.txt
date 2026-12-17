@@ -1,0 +1,16 @@
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.exe
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.deps.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.runtimeconfig.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.runtimeconfig.dev.json
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\bin\Debug\net10.0\Course Waitlist and Roster Export.pdb
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.GeneratedMSBuildEditorConfig.editorconfig
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.AssemblyInfoInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.AssemblyInfo.cs
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.csproj.CoreCompileInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\refint\Course Waitlist and Roster Export.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.pdb
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course Waitlist and Roster Export.genruntimeconfig.cache
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\ref\Course Waitlist and Roster Export.dll
+F:\Phase -2\C# Digital Foundation Scope\C#\Course Waitlist and Roster Export\obj\Debug\net10.0\Course W.E554805C.Up2Date
