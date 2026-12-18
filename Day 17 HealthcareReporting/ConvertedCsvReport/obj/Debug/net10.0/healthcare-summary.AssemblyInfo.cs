@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("healthcare-summary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b63bb485cc59b21144404e317ced272ecd0dff0a")]
 [assembly: System.Reflection.AssemblyProductAttribute("healthcare-summary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("healthcare-summary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

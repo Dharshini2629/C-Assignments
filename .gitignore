@@ -1,0 +1,27 @@
+﻿# .NET build output
+**/bin/
+**/obj/
+
+# Visual Studio workspace files
+.vs/
+**/.vs/
+
+# User-specific IDE files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+**/packages/
+*.nupkg
+
+# Test results and coverage
+**/TestResults/
+*.coverage
+*.coveragexml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
