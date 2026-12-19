@@ -17,30 +17,6 @@ A collection of console application exercises completed as part of a C# learning
 
 Some early assignment folders contain multiple exercises in a single `Program.cs`; consult the task comments in each file to see the exercise sections.
 
-## Requirements
-
-- .NET SDK 10.0 for Days 11–17.
-- .NET SDK 11.0 for Day 18.
-- SQL Server LocalDB (or another SQL Server instance) for Day 16.
-
-Each assignment is a separate project and has its own solution file. Open the solution in the assignment folder, or run a project directly from the repository root.
-
-## Run an assignment
-
-For example, to run Day 14:
-
-```powershell
-dotnet run --project ".\Day 14 -Course Waitlist and Roster Export\Course Waitlist and Roster Export.csproj"
-```
-
-Use the corresponding `.csproj` path for another console assignment. To build instead, replace `run` with `build`.
-
-## Run the Day 18 tests
-
-```powershell
-dotnet test ".\Day 18 - Defect Reproduction and TDD\DiscountTesting\DiscountTesting.slnx"
-```
-
 ## Day 16 database configuration
 
 Day 16 reads the `DefaultConnection` connection string from `appsettings.json`. The checked-in setting uses SQL Server LocalDB. Update it for your SQL Server instance before running the application, then apply the included EF Core migration if the database has not been created:
